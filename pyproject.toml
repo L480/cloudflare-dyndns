@@ -17,7 +17,7 @@ classifiers = [
 dependencies = [
   "cloudflare>=5.11.0,<6",
   "fastapi>=0.165.2",
-  "uvicorn[standard]>=0.55.0",
+  "uvicorn[standard]>=0.56.0",
   "pydantic>=2.14.4",
   "pydantic-settings>=2.16.4",
 ]
