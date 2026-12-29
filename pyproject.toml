@@ -16,14 +16,14 @@ classifiers = [
 ]
 dependencies = [
   "cloudflare>=5.11.0,<6",
-  "fastapi>=0.168.0",
+  "fastapi>=0.168.4",
   "uvicorn[standard]>=0.57.0",
   "pydantic>=2.14.4",
   "pydantic-settings>=2.16.4",
 ]
 
 [project.optional-dependencies]
-metrics = ["prometheus-client>=0.21"]
+metrics = ["prometheus-client>=0.27.0"]
 
 [project.scripts]
 cloudflare-dyndns = "cloudflare_dyndns.__main__:main"
@@ -34,13 +34,13 @@ Issues = "https://github.com/l480/cloudflare-dyndns/issues"
 
 [dependency-groups]
 dev = [
-  "mypy>=2.4.1",
+  "mypy>=2.5.0",
   "pytest>=9.2.0",
   "pytest-asyncio>=1.5.0",
   "pytest-cov>=6.0",
   "respx>=0.21",
   "httpx>=0.29.0",
-  "ruff>=0.17.7",
+  "ruff>=0.17.8",
 ]
 
 [build-system]
